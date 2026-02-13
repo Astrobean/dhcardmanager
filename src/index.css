@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Oswald:wght@200..700&family=Overpass:ital,wght@0,100..900;1,100..900&display=swap');
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-dh-purple: #22135f;
+  --color-dh-dark-purple: #1a162f;
+  --color-dh-yellow: #e7c74b;
+  --color-dh-cyan: #83cdc2;
+
+  --font-title: 'Oswald', sans-serif;
+  --font-body: 'Overpass', sans-serif;
+  --font-cursive: 'Dancing Script', cursive;
+}
+
+:root {
+  --background: #f0f0f0;
+  /* Light gray background for the app, not the card */
+  --foreground: #0f172a;
+}
